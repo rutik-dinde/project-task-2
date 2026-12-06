@@ -1,0 +1,49 @@
+### Register User
+POST http://localhost:8081/api/users/register
+Content-Type: application/json
+
+{
+  "name": "Rutik Dinde",
+  "email": "rutik.test@example.com",
+  "password": "Rutik@123"
+}
+
+### Login User
+POST http://localhost:8081/api/users/login
+Content-Type: application/json
+
+{
+  "email": "rutik.test@example.com",
+  "password": "Rutik@123"
+}
+
+### Add Course
+POST http://localhost:8081/api/courses
+Content-Type: application/json
+
+{
+  "title": "Java Full Stack Development",
+  "description": "Learn Java, Spring Boot, React and MySQL",
+  "category": "Programming",
+  "duration": "6 Months"
+}
+
+### Get All Courses
+GET http://localhost:8081/api/courses
+
+### Get Course By ID
+GET http://localhost:8081/api/courses/1
+
+### Update Course
+PUT http://localhost:8081/api/courses/1
+Content-Type: application/json
+
+{
+  "title": "Advanced Java Full Stack",
+  "description": "Learn Java, Spring Boot, React and MySQL",
+  "category": "Programming",
+  "duration": "8 Months"
+}
+
+### Delete Course
+DELETE http://localhost:8081/api/courses/1
